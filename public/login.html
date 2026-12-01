@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+
+<head>
+    <title>Iniciar sesión - Academia Triunfadores</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+</head>
+
+<body class="bg-light">
+    <nav class="navbar navbar-expand-lg bg-dark navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><img src="img/logo.png" alt="Logo" width="80px"></a>
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link" href="index.html">Volver al inicio</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container d-flex justify-content-center align-items-center" style="min-height:100vh;">
+        <div class="card shadow-sm p-4" style="max-width: 400px; width: 100%; margin-top: 60px;">
+            <h3 class="text-center mb-4">Iniciar sesión</h3>
+            <form id="formLogin">
+                <div class="mb-3">
+                    <label for="usuario" class="form-label">Usuario</label>
+                    <input type="text" id="usuario" class="form-control" autocomplete="username" required>
+                </div>
+                <div class="mb-3">
+                    <label for="clave" class="form-label">Contraseña</label>
+                    <input type="password" id="clave" class="form-control" autocomplete="current-password" required>
+                </div>
+                <button type="submit" id="btnIngresar" class="btn btn-dark w-100">Ingresar</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/login.js"></script>
+    <script src="js/nav.js"></script>
+</body>
+
+</html>
